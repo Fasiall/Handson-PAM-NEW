@@ -17,8 +17,8 @@ import com.itera.pam.p10.MockAiRepository
 import kotlinx.coroutines.launch
 
 // Hands-on 2: Prompt Engineering — System Instruction
-// Tugas: lengkapi buildPrompt() agar menambahkan instruksi "system" di depan
-// pertanyaan pengguna, supaya gaya jawaban AI konsisten.
+// buildPrompt() menambahkan instruksi "system" di depan pertanyaan pengguna,
+// supaya gaya jawaban AI konsisten.
 
 fun buildPrompt(userInput: String): String {
     val systemInstruction =

@@ -14,9 +14,9 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 
 // Hands-on 2: SQLDelight — Insert & Query
-// Lengkapi CatatanRepository di bawah agar bisa membaca semua catatan
-// sebagai Flow (otomatis emit ulang saat data berubah) dan menambah/
-// menghapus catatan. Kamu akan memakai repository ini di Latihan 3.
+// CatatanRepository membaca semua catatan sebagai Flow (otomatis emit ulang
+// saat data berubah) dan menyediakan operasi tambah/hapus. Repository ini
+// dipakai lagi di Latihan 3.
 
 class CatatanRepository(private val database: AppDatabase) {
 
@@ -39,6 +39,6 @@ class CatatanRepository(private val database: AppDatabase) {
 fun Handson2Screen(database: AppDatabase) {
     Column(modifier = Modifier.padding(16.dp)) {
         Text("Hands-on 2: SQLDelight Repository")
-        Text("Lengkapi CatatanRepository di file ini (Handson2Repository.kt), lalu buka Latihan 3 untuk mencobanya langsung di UI.")
+        Text("CatatanRepository siap digunakan — buka Latihan 3 untuk mencoba CRUD-nya langsung di UI.")
     }
 }

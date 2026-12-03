@@ -13,8 +13,8 @@ import kotlin.test.Test
 import kotlin.test.assertNotNull
 
 // Hands-on 3: Koin DI Module
-// Tugas: pastikan `appModule` (package `di`) benar-benar bisa di-resolve oleh
-// Koin container, dan setiap dependency ter-hubung dengan benar.
+// Test ini memastikan `appModule` (package `di`) benar-benar bisa di-resolve
+// oleh Koin container, dan setiap dependency ter-hubung dengan benar.
 class KoinModuleTest : KoinTest {
 
     private val counter: Counter by inject()

@@ -30,8 +30,8 @@ import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 
 // Hands-on 1: Panggil AI API Dasar (Gemini)
-// Tugas: lengkapi RealAiRepository.ask() supaya benar-benar memanggil
-// Gemini API lewat Ktor, lalu parsing responsnya menjadi teks jawaban.
+// RealAiRepository memanggil Gemini API lewat Ktor, lalu mem-parsing
+// responsnya menjadi teks jawaban.
 //
 // Bentuk request Gemini (POST, JSON):
 //   { "contents": [ { "parts": [ { "text": "<prompt>" } ] } ] }

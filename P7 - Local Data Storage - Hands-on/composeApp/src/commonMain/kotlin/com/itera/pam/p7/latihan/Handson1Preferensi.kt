@@ -23,8 +23,8 @@ import com.itera.pam.p7.db.AppDatabase
 // tabel `Preferensi` pada database SQLDelight yang sama (lihat Preferensi.sq).
 // Pola read-modify-write-nya identik dengan cara kerja DataStore.
 //
-// Tugas: simpan & tampilkan "jumlah aplikasi dibuka", yang bertambah 1
-// setiap kali layar ini dibuka, dan nilainya PERSISTEN (coba tutup lalu
+// Layar ini menyimpan & menampilkan "jumlah aplikasi dibuka", yang bertambah
+// 1 setiap kali layar ini dibuka, dan nilainya PERSISTEN (coba tutup lalu
 // buka lagi aplikasinya — nilainya harus lanjut, bukan reset ke 0/1).
 
 private const val KEY_JUMLAH_DIBUKA = "jumlah_dibuka"

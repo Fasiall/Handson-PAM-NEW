@@ -5,7 +5,7 @@ import kotlin.test.Test
 import kotlin.test.assertEquals
 
 // Hands-on 1: Unit Test Dasar — Counter (Arrange-Act-Assert)
-// Tugas: lengkapi 3 test di bawah mengikuti pola AAA.
+// 3 test di bawah mengikuti pola AAA.
 // Jalankan lewat IDE (klik ikon ▶️ di sebelah class/fun) atau
 // `./gradlew :composeApp:desktopTest`.
 class CounterTest {
